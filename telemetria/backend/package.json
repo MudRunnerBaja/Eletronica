@@ -23,7 +23,7 @@
     "express": "^4.18.2",
     "mongoose": "^8.0.3",
     "serialport": "^12.0.0",
-    "socket.io": "^4.7.3",
+    "socket.io": "^4.8.4",
     "virtual-serialport": "^4.0.1"
   }
 }
